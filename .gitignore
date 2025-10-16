@@ -1,1 +1,6 @@
-venv-2fa
+venv-2fa*.pyc
+__pycache__/
+db.sqlite3
+venv/
+*.env
+/staticfiles/
